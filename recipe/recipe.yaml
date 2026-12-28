@@ -13,7 +13,7 @@ source:
   sha256: de36e0db7108af5f4328308da9a4049311c4d5e0814553d2f39078b08b05e48d
 
 build:
-  number: 2
+  number: 3
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
@@ -27,7 +27,6 @@ requirements:
     - pydantic >=1.9.0,<2
     - python >=${{ python_min }},<4.0
     - typing-extensions
-    - xeger
 
 tests:
   - python:
